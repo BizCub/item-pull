@@ -7,7 +7,7 @@ import net.minecraft.client.gui.screens.Screen;
 public class ConfigHelperClient {
 
     public static Screen getScreen(Screen parent) {
-        return ConfigHelperCommon.isConfigLoaded()
+        return Config.isLoaded()
                 ? ConfigScreens.open(ItemPull.MOD_ID, parent)
                 : parent;
     }

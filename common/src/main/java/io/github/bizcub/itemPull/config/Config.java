@@ -9,8 +9,13 @@ public interface Config {
         if (config != null) Holder.INSTANCE = config;
     }
 
+    static boolean isLoaded() {
+        return Holder.INSTANCE != Holder.DEFAULT;
+    }
+
     class Holder {
-        private static Config INSTANCE = new Config() { };
+        private static final Config DEFAULT = new Config() { };
+        private static Config INSTANCE = DEFAULT;
     }
 
     default double radius() {
