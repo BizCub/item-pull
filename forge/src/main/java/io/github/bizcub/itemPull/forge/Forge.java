@@ -1,4 +1,4 @@
-package io.github.bizcub.itemPull.platform;
+package io.github.bizcub.itemPull.forge;
 
 import io.github.bizcub.itemPull.ItemPull;
 import net.minecraftforge.fml.ModList;

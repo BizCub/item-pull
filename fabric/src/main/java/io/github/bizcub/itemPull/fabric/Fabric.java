@@ -1,4 +1,4 @@
-package io.github.bizcub.itemPull.platform;
+package io.github.bizcub.itemPull.fabric;
 
 import io.github.bizcub.itemPull.ItemPull;
 import io.github.bizcub.itemPull.config.ConfigHelperClient;
